@@ -45,3 +45,9 @@ The application has the following features:
 | List Top Songs | Minimum Plays: "0" | List 10 Songs | List 10 Songs | ok |
 | List Top Songs | Minimum Plays: "100000000" | List 7 Songs | List 7 Songs | ok |
 | List Top Songs | Minimum Plays: "1000000000" | List 3 Songs | List 3 Songs | ok |
+## Evaluation
+1. The Program could have database functionality added so songs are stored after the program is exited
+2. The program could have more ways of searching for the song you want to remove, such as being able to input an artist and have their songs listed to choose from to remove, or by showing songs under a certain number of plays.
+3. Similarly, the program could have more ways to specify which songs you want listed, not just songs over a certain number of plays.
+4. The program could be able to pull data from the internet about the number of plays a song has, so it automatically fills in the number of plays and updates them over time.
+5. The program could check for duplicate songs in case a song that is already entered is entered again, however it could also ask if the number of plays would like to be updated, if the number of plays is different.
