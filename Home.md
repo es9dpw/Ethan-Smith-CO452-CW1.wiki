@@ -18,3 +18,8 @@ The application has the following features:
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20All%20Songs.png)
 ### List Top Songs
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20Top%20Songs.png)
+### Black Box Tests on Menu Choice
+| Test | Data | Expected Result | Actual Result | Comment |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Menu Choice |  |  |  |  |
+| Menu Choice |  |  |  |  |
