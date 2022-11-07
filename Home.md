@@ -10,4 +10,4 @@ The application has the following features:
 ## Testing
 ### Main Menu
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Main%20Menu.png)
-Add Song
+### Add Song
