@@ -7,4 +7,5 @@ The application has the following features:
 * Remove a new song from the list of songs
 * Print a list of all the songs stored
 * Print a list of songs over a given number of plays
-##Testing
+## Testing
+### Main Menu 
