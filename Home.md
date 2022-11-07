@@ -29,3 +29,7 @@ The application has the following features:
 | Menu Choice | 0 | Error Message | Error Message | try again |
 | Menu Choice | 6 | Error Message | Error Message | try again |
 | Menu Choice | two | Error Message | Error Message | try again |
+###Black Box Tests on Add Song
+| Test | Data | Expected Result | Actual Result | Comment |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| Add Song | Song: "Holiday" Artist: "Green Day" Plays: "116219539" | Add song | Add song | ok |
