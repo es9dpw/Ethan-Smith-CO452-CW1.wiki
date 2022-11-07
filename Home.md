@@ -37,4 +37,11 @@ The application has the following features:
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Remove Song | Song: "Holiday" | Remove Song | Remove song | ok |
-| Remove Song | Song: "Non Existent Song" | Song not found | Song not found | return to main menu |
+| Remove Song | Song: "Non-Existent Song" | Song not found | Song not found | return to main menu |
+### Black Box Tests on Print Songs
+| Test | Data | Expected Result | Actual Result | Comment |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| List Songs | option: "3" | List All Songs | List All Songs | ok |
+| List Top Songs | Minimum Plays: "0" | List 10 Songs | List 10 Songs | ok |
+| List Top Songs | Minimum Plays: "100000000" | List 7 Songs | List 7 Songs | ok |
+| List Top Songs | Minimum Plays: "1000000000" | List 3 Songs | List 3 Songs | ok |
