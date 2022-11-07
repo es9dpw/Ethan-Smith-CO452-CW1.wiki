@@ -21,5 +21,11 @@ The application has the following features:
 ### Black Box Tests on Menu Choice
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Menu Choice |  |  |  |  |
-| Menu Choice |  |  |  |  |
+| Menu Choice | 1 | Add song called | Add song called | ok |
+| Menu Choice | 2 | Remove song called | Remove song called | ok |
+| Menu Choice | 3 | List songs called | List songs called | ok |
+| Menu Choice | 4 | List top songs called | List top songs called | ok |
+| Menu Choice | 5 | Exit program | Exit program | ok |
+| Menu Choice | 0 | Error Message | Error Message | try again |
+| Menu Choice | 6 | Error Message | Error Message | try again |
+| Menu Choice | two | Error Message | Error Message | try again |
