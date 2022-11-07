@@ -37,3 +37,4 @@ The application has the following features:
 | Test | Data | Expected Result | Actual Result | Comment |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | Remove Song | Song: "Holiday" | Remove Song | Remove song | ok |
+| Remove Song | Song: "Non Existent Song" | Song not found | Song not found | return to main menu |
