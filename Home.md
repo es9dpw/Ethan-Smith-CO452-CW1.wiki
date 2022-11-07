@@ -11,3 +11,10 @@ The application has the following features:
 ### Main Menu
 ![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Main%20Menu.png)
 ### Add Song
+![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Add%20Song.png)
+### Remove Song
+![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Remove%20Song.png)
+### List All Songs
+![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20All%20Songs.png)
+### List Top Songs
+![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/List%20Top%20Songs.png)
