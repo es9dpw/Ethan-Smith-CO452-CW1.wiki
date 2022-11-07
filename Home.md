@@ -8,4 +8,6 @@ The application has the following features:
 * Print a list of all the songs stored
 * Print a list of songs over a given number of plays
 ## Testing
-### Main Menu 
+### Main Menu
+![](https://github.com/es9dpw/Ethan-Smith-CO452-CW1/blob/main/Wiki_Images/Main%20Menu.png)
+Add Song
